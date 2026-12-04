@@ -1,10 +1,11 @@
 # Health — steward snapshot
 
-_Last run: 2026-12-03 11:37 EST (steward daily run). Overwritten each run; latest state only._
+_Last run: 2026-12-03 19:21 EST (steward daily run). Overwritten each run; latest state only._
 
-> **No change since the last run (2026-12-02 21:31).** No commits, PR movement (#13 still the
-> only open PR), or branch movement since. `LEARNINGS.md` unchanged (last touched 2026-07-31),
-> nothing `building`/`discussing`. Audit green. CLAUDE.md leftovers re-checked: still true.
+> **No change since the last run (2026-12-03 11:37).** Only two quiet builder runs since (13:21,
+> 17:28). No PR movement (#13 still the only open PR) or branch movement. `LEARNINGS.md` unchanged
+> (last touched 2026-07-31), nothing `building`/`discussing`. Audit green. CLAUDE.md leftovers
+> re-checked: still true.
 
 ## Status counts (19 features)
 - ✅ **shipped:** 16 — 001–010, 012–017 (all merged, #16–#29)
@@ -24,8 +25,8 @@ _Last run: 2026-12-03 11:37 EST (steward daily run). Overwritten each run; lates
   - Dashboard ↔ folders 1:1 (001–019). No orphans.
   - `LEARNINGS.md`: no dupes, no contradictions, no dead refs. Unchanged.
   - No `backlog/PAUSED`. Untracked `ios/` and `Alpine-Night-Loop/` left untouched.
-  - No builder run since last night's (2026-12-02 21:31, quiet). Steward commits from last
-    night and this run are local only (docs); they go up with the next push.
+  - `main` is clean and level with `origin/main` — earlier steward/builder doc commits are pushed.
+    This run's commit is local until the next push.
 - Dashboard "Last run" line refreshed.
 - No push sent — nothing new needs you; the items below are all carried over.
 
