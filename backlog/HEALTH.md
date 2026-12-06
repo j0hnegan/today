@@ -1,8 +1,8 @@
 # Health — steward snapshot
 
-_Last run: 2026-12-05 19:36 EST (steward daily run). Overwritten each run; latest state only._
+_Last run: 2026-12-06 17:06 EST (steward daily run). Overwritten each run; latest state only._
 
-> **No change since the last run (2026-12-05 13:30).** No commits of any kind since, no PR movement
+> **No change since the last run (2026-12-05 19:36).** No commits of any kind since, no PR movement
 > (#13 still the only open PR) and no branch movement. `LEARNINGS.md` unchanged (last touched
 > 2026-07-30), nothing `building`/`discussing`. Audit green. CLAUDE.md leftovers re-checked: still true.
 
@@ -24,21 +24,21 @@ _Last run: 2026-12-05 19:36 EST (steward daily run). Overwritten each run; lates
   - Dashboard ↔ folders 1:1 (001–019). No orphans.
   - `LEARNINGS.md`: no dupes, no contradictions, no dead refs. Unchanged.
   - No `backlog/PAUSED`. Untracked `ios/` and `Alpine-Night-Loop/` left untouched.
-  - `main` is clean; it is 1 docs commit ahead of `origin/main` (the 13:30 steward run), 2 after
-    this run. Both are local until the next push.
+  - `main` is clean; it is 2 docs commits ahead of `origin/main` (both 12-05 steward runs), 3 after
+    this run. All local until the next push.
 - Dashboard "Last run" line refreshed.
 - No push sent — nothing new needs you; the items below are all carried over.
 
 ## Needs John
 
-- **🟡 `CLAUDE.md` — three small leftovers** (yours to edit; I don't touch it). Still true 2026-12-05:
+- **🟡 `CLAUDE.md` — three small leftovers** (yours to edit; I don't touch it). Still true 2026-12-06:
   - "Key directories" lists `components/focus/*` as `PagePanel`, `NoteEditor`, **`TaskListPanel`**
     — that file doesn't exist (it's `TaskSidebar.tsx`).
   - `components/day/*` (`TodayLayout`, `DayDoc`, `DayDocPanel`, task pills) isn't in "Key directories".
   - Tech Stack says `/api/cron/*` runs on Node — there's no `app/api/cron/`.
 - **🟡 019 still blocked on a migration you'd run by hand.** No `PLAID_*` vars, no `plaid` dep, none of
   the four tables. One migration flips it to `ready` and unblocks 018 behind it.
-- **011 search — 181 days untouched.** Task search is covered (keywords, picker, MCP `search_tasks`).
+- **011 search — 182 days untouched.** Task search is covered (keywords, picker, MCP `search_tasks`).
   Narrow to docs/notes-only or close as absorbed.
 - **🟡 The Today/day-doc work has no backlog folder.** ~25 hand commits (08-15 → 09-23) the board
   doesn't know exist. One retroactive `/backlog` folder would let the loop iterate on it.
@@ -47,12 +47,12 @@ _Last run: 2026-12-05 19:36 EST (steward daily run). Overwritten each run; lates
 
 | Item | Untouched | Note |
 |---|---|---|
-| 011 search | 181 days | Overtaken — narrow or close (above) |
-| 018 finance tab | 177 days | Gated on 019 by design |
-| 019 Plaid sync | 177 days | Blocked on the migration (above) |
-| [Draft PR #13](https://github.com/j0hnegan/today/pull/13) iOS shell | 188 days | `feat/ios-capacitor`, 1 commit, no folder. Track, park, or close. Untracked `ios/` correlates. |
-| `feature/task-triage-v2` | 167 days | Local, 1 commit, no PR/folder. Likely moot if auto-triage is retired. |
-| `origin/claude/fix-task-categorization-j8nuy` | 218 days | 1 commit, no PR ever filed. |
+| 011 search | 182 days | Overtaken — narrow or close (above) |
+| 018 finance tab | 178 days | Gated on 019 by design |
+| 019 Plaid sync | 178 days | Blocked on the migration (above) |
+| [Draft PR #13](https://github.com/j0hnegan/today/pull/13) iOS shell | 189 days | `feat/ios-capacitor`, 1 commit, no folder. Track, park, or close. Untracked `ios/` correlates. |
+| `feature/task-triage-v2` | 168 days | Local, 1 commit, no PR/folder. Likely moot if auto-triage is retired. |
+| `origin/claude/fix-task-categorization-j8nuy` | 219 days | 1 commit, no PR ever filed. |
 
 ## Cleanup candidates (not the steward's to delete)
 - Local `claude/wonderful-einstein`, `claude/wonderful-goodall`, `ios-app` — 0 commits ahead of main.
