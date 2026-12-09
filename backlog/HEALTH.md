@@ -1,9 +1,10 @@
 # Health — steward snapshot
 
-_Last run: 2026-12-08 23:02 EST (steward daily run). Overwritten each run; latest state only._
+_Last run: 2026-12-09 18:10 EST (steward daily run). Overwritten each run; latest state only._
 
-> **No change since the last run (2026-12-08 12:59).** Only commit since is one quiet builder run
-> (2026-12-08 13:21, board unchanged). No PR movement (#13 still the only open PR). `LEARNINGS.md` unchanged (last touched 2026-07-30),
+> **No change since the last run (2026-12-08 23:02).** Only commit since is one quiet builder run
+> (2026-12-09 18:10, board unchanged).
+> No PR movement (#13 still the only open PR). `LEARNINGS.md` unchanged (last touched 2026-07-30),
 > nothing `building`/`discussing`. Audit green. CLAUDE.md leftovers re-checked: still true.
 
 ## Status counts (19 features)
@@ -24,20 +25,20 @@ _Last run: 2026-12-08 23:02 EST (steward daily run). Overwritten each run; lates
   - Dashboard ↔ folders 1:1 (001–019). No orphans.
   - `LEARNINGS.md`: no dupes, no contradictions, no dead refs. Unchanged.
   - No `backlog/PAUSED`. Untracked `ios/` and `Alpine-Night-Loop/` left untouched.
-  - `main` is clean and level with `origin/main`; this run's docs commit is local until the next push.
+  - `main` is clean and ahead of `origin/main` by docs-only loop commits (yesterday's steward run, today's builder run, this run) — local until the next push.
 - Dashboard "Last run" line refreshed.
 - No push sent — nothing new needs you; the items below are all carried over.
 
 ## Needs John
 
-- **🟡 `CLAUDE.md` — three small leftovers** (yours to edit; I don't touch it). Still true 2026-12-08:
+- **🟡 `CLAUDE.md` — three small leftovers** (yours to edit; I don't touch it). Still true 2026-12-09:
   - "Key directories" lists `components/focus/*` as `PagePanel`, `NoteEditor`, **`TaskListPanel`**
     — that file doesn't exist (it's `TaskSidebar.tsx`).
   - `components/day/*` (`TodayLayout`, `DayDoc`, `DayDocPanel`, task pills) isn't in "Key directories".
   - Tech Stack says `/api/cron/*` runs on Node — there's no `app/api/cron/`.
 - **🟡 019 still blocked on a migration you'd run by hand.** No `PLAID_*` vars, no `plaid` dep, none of
   the four tables. One migration flips it to `ready` and unblocks 018 behind it.
-- **011 search — 184 days untouched.** Task search is covered (keywords, picker, MCP `search_tasks`).
+- **011 search — 185 days untouched.** Task search is covered (keywords, picker, MCP `search_tasks`).
   Narrow to docs/notes-only or close as absorbed.
 - **🟡 The Today/day-doc work has no backlog folder.** ~25 hand commits (08-15 → 09-23) the board
   doesn't know exist. One retroactive `/backlog` folder would let the loop iterate on it.
@@ -46,12 +47,12 @@ _Last run: 2026-12-08 23:02 EST (steward daily run). Overwritten each run; lates
 
 | Item | Untouched | Note |
 |---|---|---|
-| 011 search | 184 days | Overtaken — narrow or close (above) |
-| 018 finance tab | 180 days | Gated on 019 by design |
-| 019 Plaid sync | 180 days | Blocked on the migration (above) |
-| [Draft PR #13](https://github.com/j0hnegan/today/pull/13) iOS shell | 191 days | `feat/ios-capacitor`, 1 commit, no folder. Track, park, or close. Untracked `ios/` correlates. |
-| `feature/task-triage-v2` | 170 days | Local, 1 commit, no PR/folder. Likely moot if auto-triage is retired. |
-| `origin/claude/fix-task-categorization-j8nuy` | 221 days | 1 commit, no PR ever filed. |
+| 011 search | 185 days | Overtaken — narrow or close (above) |
+| 018 finance tab | 181 days | Gated on 019 by design |
+| 019 Plaid sync | 181 days | Blocked on the migration (above) |
+| [Draft PR #13](https://github.com/j0hnegan/today/pull/13) iOS shell | 192 days | `feat/ios-capacitor`, 1 commit, no folder. Track, park, or close. Untracked `ios/` correlates. |
+| `feature/task-triage-v2` | 171 days | Local, 1 commit, no PR/folder. Likely moot if auto-triage is retired. |
+| `origin/claude/fix-task-categorization-j8nuy` | 222 days | 1 commit, no PR ever filed. |
 
 ## Cleanup candidates (not the steward's to delete)
 - Local `claude/wonderful-einstein`, `claude/wonderful-goodall`, `ios-app` — 0 commits ahead of main.
