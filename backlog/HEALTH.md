@@ -1,8 +1,8 @@
 # Health — steward snapshot
 
-_Last run: 2026-12-19 01:25 EST (steward; scheduled 2026-12-18 19:11, ran late). Overwritten each run; latest state only._
+_Last run: 2026-12-19 14:05 EST (steward; scheduled 2026-12-19 07:11, ran late). Overwritten each run; latest state only._
 
-> **No change since the last run (2026-12-18 11:56).** Only new commits are two quiet builder runs (13:25, 01:20),
+> **No change since the last run (2026-12-19 01:25).** No new commits on `main` since then,
 > no PR movement (#13 still the only open PR). `LEARNINGS.md` unchanged (last touched 2026-07-31),
 > nothing `building`/`discussing`. Audit green. CLAUDE.md leftovers re-checked: still true.
 
@@ -40,9 +40,9 @@ _Last run: 2026-12-19 01:25 EST (steward; scheduled 2026-12-18 19:11, ran late).
   Narrow to docs/notes-only or close as absorbed.
 - **🟡 The Today/day-doc work has no backlog folder.** ~25 hand commits (08-15 → 09-23) the board
   doesn't know exist. One retroactive `/backlog` folder would let the loop iterate on it.
-- **🟢 Steward and builder overlapped again (2nd day running).** This run was scheduled 19:11 but started
-  01:20 — the same minute as the builder's 01:20 run, in the same checkout. Harmless (builder committed
-  first; I edited only README's dashboard + this file), but spacing the two schedules apart would stop it.
+- **🟢 Steward runs keep starting late** (this one: scheduled 07:11, ran 14:03; no builder overlap this
+  time). Harmless, but the previous two runs collided with the builder in the same checkout — spacing the
+  schedules apart would prevent that.
 
 ## Stale — re-triage? (>30 days, not auto-closed)
 
